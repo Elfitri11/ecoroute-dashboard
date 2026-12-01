@@ -1,0 +1,4 @@
+﻿skenario;jumlah_trip;jarak_km;bbm_liter;co2_kg;biaya_rp
+Sebelum - urut ID (acak, batas atas);5;104,18;20,84;55,84;141688
+Sebelum - sapuan (baseline utama);6;91,6;18,32;49,1;124578
+Sesudah - NN + 2-opt;5;60,84;12,17;32,61;82743
